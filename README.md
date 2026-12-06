@@ -2,6 +2,9 @@
 
 Application web de gestion des emplois du temps d'une école , avec génération automatique par algorithme génétique. Projet de fin d'études (Licence en Sciences Mathématiques et Informatique, Faculté des Sciences d'Agadir, Université Ibn Zohr, 2024-2025), réalisé en binôme avec Samir Ouhmmou, encadré par Mme Fadwa Lachhab. Soutenu le 04/06/2025.
 
+> **Sécurité :** audit après soutenance, faille IDOR corrigée et testée (401/403/404/429).
+> Voir la section [Sécurité](#sécurité) et le [rapport de tests](docs/rapport-tests-securite.md).
+
 ## Fonctionnalités
 
 | Espace | Fonctionnalités |
